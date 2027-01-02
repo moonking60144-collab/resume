@@ -1,161 +1,220 @@
-<a class="skip" href="#main">跳到履歷</a>
-<header class="wrap mast" id="top">
-<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Wyden</a>
-<nav aria-label="頁面導覽"><a href="#work">經歷</a><a href="#projects">專案</a><a href="#skills">技術</a><a class="out" href="https://github.com/moonking60144-collab">GitHub <span aria-hidden="true">↗</span></a></nav>
-</header>
-
-<main id="main">
-<section class="wrap hero" aria-labelledby="who">
-<div class="intro">
-<p class="kicker">軟體工程師 <span>/</span> Software Engineer</p>
-<h1 id="who">羅智加 <i lang="en">Wyden</i></h1>
-<p class="lead">我在扣件製造業負責生產報工與物料需求規劃（MRP）兩套系統，從需求分析、系統設計到開發與維運。</p>
-<p>這兩套系統的起點，是現場查工令得等好幾張表單載入，生管算一次物料需求要花上半小時。我和使用者一起梳理流程，保留既有 ERP，將常用查詢和需求計算逐步移到新的 Web 系統。</p>
-<div class="connect"><a class="button" href="#projects">看三個工程案例 <span aria-hidden="true">↓</span></a><a href="mailto:moonking60144@gmail.com">Email <span aria-hidden="true">↗</span></a><a href="https://leetcode.com/u/lqnIBxO4ep/">LeetCode <span aria-hidden="true">↗</span></a></div>
+<section class="chapter" id="about" aria-labelledby="about-title">
+<h2 id="about-title"><span>01 / 關於我</span>About Me</h2>
+<div class="prose">
+<h3>「這一步，為什麼得靠人記得？」</h3>
+<p>我在桃園做軟體開發，平常最常跟生管、倉管和產線人員一起看系統。比起只看需求單，我更喜歡請對方照平常的方式做一次。哪裡要等、哪個數字得抄到另一張表、什麼情況下不能照規則走，往往在這時候才看得出來。</p>
+<p>例如一批線材換了工令，上一張還沒結清。這時候直接把領料量加總，數字看起來很完整，同一批料卻可能算了兩次。我從批號往回追，跟現場釐清每一次領用、耗用和退料，才決定哪些數量可以交給系統算。</p>
+<h3>我怎麼和 AI Agent 一起工作</h3>
+<p>我會先寫下要解決的問題、不能動的範圍，以及什麼結果能證明我想錯了。接著讓 Agent 追程式、比較做法、實作和補測試。我負責選擇方案，再用原始資料、操作畫面或另一套實作交叉核對。遇到判斷錯誤，就留下一個下次能重跑的案例。</p>
+<a class="text-link" href="#agent">看我怎麼測試 Agent 的判斷 ↓</a>
 </div>
-<div class="drawing" aria-hidden="true"><img src="assets/fastener.svg" width="540" height="390" alt=""/></div>
 </section>
 
-<nav class="wrap measures" aria-label="專案數據與案例連結">
-<a href="#mrp"><span>MRP<span class="jump" aria-hidden="true">↘</span></span><strong>30<small> 分鐘</small> <em>→</em> 10–20<small> 秒</small></strong><span>MRP 整輪作業時間，依現場操作估算</span></a>
-<a href="#report"><span>Report<span class="jump" aria-hidden="true">↘</span></span><strong>790 <em>/</em> 816<small> 筆</small></strong><span>2026 年 10 月，系統登記了 96.8% 的工令報工</span></a>
-<a href="#je"><span>JE Reader<span class="jump" aria-hidden="true">↘</span></span><strong>11<small> 個資料來源</small></strong><span>同一輪規劃，共用一個讀取截止點</span></a>
-</nav>
-
-<section class="wrap grid-section" id="work" aria-labelledby="career">
-<h2 id="career">工作經歷<span lang="en">Experience</span></h2>
-<article class="employer">
-<div class="job">
-<header><h3>軟體工程師</h3><span class="date"><time datetime="2025-09">2025.09</time> 至今</span></header>
-<p class="org">宏得螺絲工業股份有限公司</p>
-<p>負責公司內部系統與資訊環境。和生產、倉儲及生管人員確認需求，將工令、報工、庫存和採購資料串接起來，持續處理上線後的流程調整與效能問題。</p>
+<section class="chapter" id="work" aria-labelledby="career">
+<h2 id="career"><span>02 / 工作經歷</span>Experience</h2>
+<div class="timeline">
+<article class="prose">
+<div class="period"><time datetime="2025-09">2025.09</time> — 至今</div>
+<h3>宏得螺絲工業股份有限公司</h3>
+<p class="role">軟體工程師</p>
+<p>剛到宏得時，我從 Ragic ERP 的表單和 JavaScript 工作流程做起，跟倉管逐筆核對扣料、完工入庫的條件，接著處理料號版次與核價。後來，我開始負責從需求訪談、資料庫設計、前後端開發到部署與維運的完整流程。</p>
+<ul class="duties">
+<li><strong>生產與物料規劃</strong>　我開發的報工與物料需求規劃系統，分別在 2026 年 2 月和 5 月上線。保留原 ERP 的寫入流程，將工令查詢與需求試算移到新的 Web 介面。</li>
+<li><strong>內部 AI 工具</strong>　開發能回查文件原文的知識問答、會議錄音辨識與摘要。用措辭相近、作業規則不同的文件，逐題核對回答引用的段落。</li>
+<li><strong>維運與效能診斷</strong>　維護公司伺服器、網域、儲存與網路。遇到報工變慢，我會把主機負載、ERP 回應時間和 Node.js 事件迴圈延遲放在同一條時間軸上比對。</li>
+</ul>
+<nav class="work-links" aria-label="宏得的工程案例"><span>PROJECT</span><a href="#report">Report ↓</a><a href="#mrp">MRP ↓</a><a href="#je">JE Reader ↓</a><a href="#print">Print Platform ↓</a></nav>
+</article>
+<article class="prose">
+<div class="period"><time datetime="2025-06">2025.06</time> — <time datetime="2025-08">2025.08</time></div>
+<h3>弘馳科技有限公司</h3>
+<p class="role">助理工程師</p>
+<p>為了不用每次調整產線讀碼器後，都手動重跑一樣的測試，我開始自學 Python，把測試寫成腳本。這是我對軟體開發產生興趣的起點。除了設定讀碼器和排查設備異常，我也負責英文官網的前端開發、伺服器維護與信箱備份。</p>
+</article>
 </div>
-<details class="project-fold" id="projects">
-<summary>
-<span class="project-word" lang="en">PROJECT</span>
-<span class="project-names" lang="en">MRP · Report · JE Reader</span>
-<span class="project-action"><span class="when-closed">展開</span><span class="when-open">收合</span><span class="chevron" aria-hidden="true"></span></span>
-</summary>
-<div class="project-body">
+</section>
+
+<section class="chapter" id="education" aria-labelledby="school">
+<h2 id="school"><span>03 / 學歷與進修</span>Education</h2>
+<div class="prose">
+<div class="period"><time datetime="2025-09">2025.09</time> — 在學</div>
+<h3>健行科技大學</h3>
+<p class="role">資訊管理及人工智慧應用系 · 二技假日班</p>
+<p>平日工作，假日回學校上課。修過動態網頁設計、AI 應用規劃及財會資訊管理系統。工作上遇到的訂單、庫存和入出庫紀錄，也讓我更想弄懂不同部門怎麼看待同一筆資料。</p>
+<p>課外用 Python 練習演算法與資料結構，透過 C++ 理解指標與記憶體，再把對資料儲存的好奇帶進 Rust JE Reader，從交易日誌研究一筆修改什麼時候才算生效。</p>
+</div>
+</section>
+
+<section class="chapter" id="skills" aria-labelledby="tech">
+<h2 id="tech"><span>04 / 技術與實作</span>Tech Stack</h2>
+<dl class="stack-list">
+<dt>前端與介面</dt>
+<dd><strong>TypeScript · React · Next.js</strong><p>從產線依機台找工令的操作畫面，到生管橫跨 27 週的試算表，讓使用者能從彙總數字追到來源明細。</p></dd>
+<dt>後端與整合</dt>
+<dd><strong>Node.js · Express · REST API · SSE</strong><p>串接 ERP，將較久的寫入交給背景任務，回傳進度與結果，處理斷線、逾時和重複提交。</p></dd>
+<dt>資料庫與系統</dt>
+<dd><strong>PostgreSQL · Prisma · SQLite · Rust</strong><p>用 SQL 核對規劃快照和結果表，以 SQLite 提供本地查詢，研究 Berkeley DB JE 的日誌重播與交易一致性。</p></dd>
+<dt>自動化與 AI</dt>
+<dd><strong>Python · JavaScript · Ragic · Agentic Workflows</strong><p>把設備測試與 ERP 規則寫成可重複執行的流程，為 AI Agent 建立任務分工、審查規則及回歸案例。</p></dd>
+<dt>部署與維運</dt>
+<dd><strong>GitHub Actions · Windows Server · AD · Synology NAS · Cloudflare</strong><p>從版本建置、部署，到網域帳號、儲存與服務異常排查，持續追蹤上線後的運作狀況。</p></dd>
+</dl>
+</section>
+
+<section class="chapter projects" id="projects" aria-labelledby="project-title">
+<h2 id="project-title"><span>05 / 精選專案</span>Selected Projects</h2>
+<nav class="project-nav" aria-label="跳到個別案例">
+<a href="#mrp">Funda-MRP</a><a href="#report">Ragic Report</a><a href="#je">Rust JE Reader</a><a href="#agent">Agent-Config</a><a href="#print">Funda Print Platform</a>
+</nav>
 <article class="case" id="mrp" aria-labelledby="m-title">
-<header class="case-head"><span class="index">01</span><div><h3 id="m-title">物料需求規劃 <i>MRP</i></h3><p class="stack">Next.js · TypeScript · PostgreSQL · Prisma</p></div><time class="date" datetime="2026-05">2026.05</time></header>
+<div class="case-head">
+<h3 id="m-title">Funda-MRP</h3>
+<p>物料需求規劃<span>Next.js · TypeScript · PostgreSQL · Prisma</span></p>
+</div>
 <div class="spread">
+<div class="prose">
+<p class="result">30 分鐘 <span>→</span> 10–20 秒</p>
+<h4>第三個月缺料，哪一週就該準備？</h4>
+<p>過去生管得在 ERP 依序同步、核對、計算、儲存。我將四步整合成一次操作。依現場觀察，整輪作業從約 30 分鐘縮短到 10–20 秒，包含等待與操作時間。</p>
+<p>成品看 12 個月，元件卻要按週備料。我讓月推表和 27 週的週推表共用同一版訂單、庫存與工令，保留每輪明細。生管點進某個月的缺口，就能追到相關工令和材料。</p>
+</div>
 <figure class="shot">
 <a href="assets/mrp.jpg" data-zoom aria-label="放大成品月推表"><img src="assets/mrp.jpg" alt="成品月推表第一筆示範料號的可用庫存為 2,740 件，前三期結餘依序為 1,740、740、負 260 件。" width="1640" height="888" loading="lazy"/><span aria-hidden="true">放大 ↗</span></a>
-<figcaption><b>01 / A</b> 成品月推表，示範資料。第一列可用庫存為 2,740 件，每期需求 1,000 件。沒有新增產出時，第三期就會短缺 260 件。</figcaption>
+<figcaption>成品月推表，示範資料。第一列可用庫存為 2,740 件，每期需求 1,000 件。沒有新增產出時，第三期就會短缺 260 件。</figcaption>
 </figure>
-<div class="copy"><h4>從缺多少，追到哪一週要備料</h4>
-<p>過去生管得在 ERP 依序執行多個步驟，一輪約 30 分鐘。我把資料同步、數量核對、需求計算和結果儲存整合成一次操作，現場觀察約 10 至 20 秒就能看到結果。</p>
-<p>成品按月排生產，元件按週看缺口。兩張表共用同一版訂單、庫存與工令，生管可以從成品缺口往下查，找到影響交期的那張工令和材料。</p>
 </div>
-</div>
-<figure class="flow" aria-labelledby="m-path">
-<figcaption id="m-path"><b>01 / B</b> 一輪計算的資料流</figcaption>
+<details>
+<summary>計算流程與跨工令用料的判斷</summary>
 <ol class="pipeline">
 <li><strong>ERP 資料</strong><span>訂單、庫存、採購、工令</span></li>
 <li><strong>建立本輪快照</strong><span>擷取資料、核對數量</span></li>
 <li><strong>依用料關係推算</strong><span>成品 12 個月、元件 27 週</span></li>
 <li><strong>儲存計算版本</strong><span>PostgreSQL 保留來源明細</span></li>
 </ol>
-</figure>
-<div class="aside-note"><h5>一批料跨工令時，怎麼算？</h5><p>同一批線材轉給下一張工令時，前一張可能還沒結清。我用批號串起領料、耗用與退料紀錄；歸屬仍有疑義的那批先列為待查，生管核對前，該批數量不計入已保留量。</p></div>
+<p>同一批線材移到下一張工令，前一張可能還沒結清。我用批號串起領料、耗用與退料。還無法確認歸屬的數量先列為待查，在生管核對前不計入已保留量。</p>
+</details>
 </article>
 
 <article class="case" id="report" aria-labelledby="r-title">
-<header class="case-head"><span class="index">02</span><div><h3 id="r-title">現場生產報工 <i>Report</i></h3><p class="stack">React · TypeScript · Node.js · Express · SQLite · SSE</p></div><time class="date" datetime="2026-02">2026.02</time></header>
+<div class="case-head">
+<h3 id="r-title">Ragic Report</h3>
+<p>現場生產報工<span>React · Node.js · Express · SQLite · SSE</span></p>
+</div>
 <div class="spread">
+<div class="prose">
+<p class="result">790 <span>/</span> 816 筆</p>
+<h4>清單在更新，產線還是得繼續報工。</h4>
+<p>現場人員原本要在 Ragic 跨表找工令。我將查詢移到 SQLite，異動仍由 Node.js 寫回 Ragic。後端用 SSE 通知前端查回結果，斷線時改用輪詢。</p>
+<p>依生產日期統計，2026 年 10 月有 33 個機台代號、816 筆附工令單號的報工紀錄，其中 790 筆由報工系統的服務帳戶登記，占 96.8%。</p>
+</div>
 <figure class="shot">
 <a href="assets/report.jpg" data-zoom aria-label="放大現場工令報工畫面"><img src="assets/report.jpg" alt="報工系統示範介面，左側篩選工令，右側依機台排列工單，並可切換製程、停機紀錄與效率統計。" width="1480" height="860" loading="lazy"/><span aria-hidden="true">放大 ↗</span></a>
-<figcaption><b>02 / A</b> 報工系統示範畫面。現場人員依機台找到未結案工令，可在同一個介面登記產量和停機原因。</figcaption>
+<figcaption>報工系統示範畫面。現場人員依機台找到未結案工令，可在同一個介面登記產量和停機原因。</figcaption>
 </figure>
-<div class="copy"><h4>背景更新時，產線照常查工令</h4>
-<p>現場人員原本要在 Ragic 跨表查詢，換頁時常要等資料載入。我將工令列表移到 SQLite，報工異動仍經 Node.js 寫回 Ragic。後端用 SSE 通知前端查回任務結果，斷線時改用輪詢。</p>
-<p>2026 年 10 月，33 個機台代號共留下 816 筆工令報工，其中 790 筆由報工系統服務帳戶登記。統計依生產日期篩選有工令單號的紀錄。</p>
 </div>
-</div>
-<figure class="flow report-flow" aria-labelledby="r-path">
-<figcaption id="r-path"><b>02 / B</b> 讀寫分流與同步</figcaption>
+<details>
+<summary>怎麼避免舊值蓋回來，或同一筆報工寫兩次？</summary>
 <div class="lanes">
 <div class="endpoint">現場操作<span>React</span></div>
 <div class="paths"><div><span>查詢工令</span><span aria-hidden="true">→</span><strong>SQLite</strong></div><div><span>提交異動</span><span aria-hidden="true">→</span><strong>Ragic API</strong></div></div>
 <div class="endpoint end">Node.js 背景同步<span>從 Ragic 讀回異動，更新 SQLite</span></div>
 </div>
-</figure>
-<div class="columns">
-<div><h5>同步讀到 100 件，現場改成 120 件</h5><p>我讓現場先讀原列表，背景另外建立新版。切換前，後端依異動工令 ID 讀回最新的 120 件，補進新版，再切換列表。回歸測試重現這個順序，核對切換後仍是 120 件。</p></div>
-<div><h5>報工已經寫入，回應卻逾時</h5><p>同一工令的異動依序執行。送出後若沒收到回應，原任務先標為待確認，再核對 Ragic 的紀錄。測試模擬回應遺失、接著有人改量，核對首次明細只寫一次，後續修改也能保留。</p></div>
+<div class="pair">
+<div><h5>同步讀到 100 件，現場改成 120 件</h5><p>保留舊清單供查詢，另建新版。切換前短暫讓新寫入排隊，等進行中的寫入完成，再按異動工令 ID 讀回最新值。回歸測試刻意重現這個順序，切換後直接查 SQLite，核對仍是 120 件。</p></div>
+<div><h5>報工已經寫入，回應卻逾時</h5><p>同一工令的異動依序執行。沒有收到回應時，原任務先標成待確認，查明 Ragic 的結果再決定是否重送。測試模擬回應遺失、接著有人改量，核對明細只寫一次，後續修改也還在。</p></div>
 </div>
+</details>
 </article>
 
 <article class="case" id="je" aria-labelledby="j-title">
-<header class="case-head"><span class="index">03</span><div><h3 id="j-title">資料庫唯讀工具 <i>JE Reader</i></h3><p class="stack">Rust · Berkeley DB Java Edition · Transaction log replay</p></div><time class="date" datetime="2026-12">2026.12</time></header>
-<div class="columns je-copy">
-<div><h4>讓 11 個資料來源讀到同一刻</h4><p>如果先取工令、過幾秒再取領料，期間剛好發生一筆交易，兩張表就可能反映不同時點。為了讓 MRP 用一致的資料計算，我研究 Berkeley DB Java Edition 的 <code>.jdb</code> 格式，用 Rust 寫了唯讀工具。</p></div>
-<div><h5>哪些異動該放進快照？</h5><p>Reader 從檢查點還原資料樹，依序重播後續紀錄。尚未提交的異動依交易 ID 暫存，收到提交紀錄才套用，中止就捨棄。所有來源讀到同一個日誌位置，才交給 MRP。回寫 ERP 仍走原來的 API。</p></div>
+<div class="case-head">
+<h3 id="j-title">Rust JE Reader</h3>
+<p>交易日誌唯讀工具<span>Rust · Berkeley DB Java Edition · SQL</span></p>
 </div>
-<figure class="je-diagram" aria-labelledby="je-flow">
-<figcaption id="je-flow"><b>03 / A</b> 從交易日誌到規劃快照</figcaption>
-<ol class="pipeline">
-<li><strong>.jdb 檔案</strong><span>讀取檢查點與索引</span></li>
-<li><strong>重播交易日誌</strong><span>追蹤提交、中止與待定異動</span></li>
-<li><strong>固定讀取截止點</strong><span>擷取 11 個來源的已提交資料</span></li>
-<li><strong>MRP 需求計算</strong><span>核對後儲存本輪版本</span></li>
-</ol>
-<fieldset class="trace">
-<legend>把讀取截止點移到不同位置，看看這筆數量會讀到多少。<small>交易示意</small></legend>
+<div class="spread">
+<div class="prose">
+<p class="result">11 個來源<span> · </span>32,459 筆</p>
+<h4>兩張表各自都對，放在一起卻可能算錯。</h4>
+<p>先取工令、幾秒後才取領料，這段時間若剛好有交易提交，兩張表就落在不同時點。我用 Rust 從檢查點還原資料樹，重播 <code>.jdb</code> 日誌，讓所有來源共用同一個讀取截止點。ERP 回寫仍走原本的 API。</p>
+<p>我按交易 ID 暫存異動，看到提交才套用，中止就捨棄。只要截止點還在提交之前，即使日誌已寫入新數量，規劃仍該使用舊值。</p>
+</div>
+<fieldset class="reader">
+<legend>選擇讀取截止點，看看快照裡有幾件？</legend>
 <input type="radio" id="p1" name="position"/><input type="radio" id="p2" name="position" checked/><input type="radio" id="p3" name="position"/>
 <div class="positions"><label for="p1"><small>01</small>原始 100 件</label><label for="p2"><small>02</small>寫入 120 件</label><label for="p3"><small>03</small>交易提交</label></div>
 <div class="reading" aria-live="polite"><div class="at1"><strong>100 件</strong>讀取截止點還在這筆修改之前。</div><div class="at2"><strong>100 件</strong>日誌已有 120 件的修改，交易尚未提交。快照保留原值。</div><div class="at3"><strong>120 件</strong>已讀到提交紀錄，快照採用這筆修改。</div></div>
 </fieldset>
+</div>
+<div class="evidence">
+<h4>我怎麼驗證讀取結果？</h4>
+<p>在 Windows 隔離環境中，Java JE 和 Rust 各自讀取同一份快照，11 個來源共 32,459 筆相符。接著跑需求計算，兩邊都在同一筆數量不符的資料停下來。</p>
+<p>我只在兩份隔離副本中修正那筆數量，再跑一次。排除每輪自動產生的識別碼，保留重複列，用 SQL 的 <code>EXCEPT ALL</code> 雙向比對 10 張暫存表和 7 張結果表，共 206,159 列，差異為 0。</p>
+</div>
+</article>
+
+<article class="case" id="agent" aria-labelledby="a-title">
+<div class="case-head" id="open">
+<h3 id="a-title">Agent-Config</h3>
+<p>個人開源專案<span>Codex · Claude Code · Antigravity</span></p>
+</div>
+<div class="spread">
+<div class="prose">
+<p class="result">24 個測試情境</p>
+<h4>同樣提到「交接」，Agent 該不該動手？</h4>
+<p>我把實際協作遇到的誤判整理成測試集，為每個情境寫下預期流程、能不能寫入和第一個動作。調整規則後，用同一組問題檢查行為，特別看那些只差一句話、授權卻不同的情況。</p>
+<a class="text-link" href="https://github.com/moonking60144-collab/Agent-Config">查看 GitHub 專案 ↗</a>
+</div>
+<dl class="comparison">
+<dt>「只整理一份交接摘要給我看。」</dt>
+<dd>預期只回覆摘要，原任務維持不動。</dd>
+<dt>「開新任務，交接後封存原任務。」</dt>
+<dd>預期先讀取原對話，再建立新任務，交接完成後才封存。</dd>
+</dl>
+</div>
+</article>
+
+<article class="case" id="print" aria-labelledby="p-title">
+<div class="case-head">
+<h3 id="p-title">Funda Print Platform</h3>
+<p>標籤列印平台<span>Rust · TypeScript · React Native · PDF</span></p>
+</div>
+<div class="spread">
+<div class="prose">
+<h4>只補印第 3、4 張，序號能不能跟原來一樣？</h4>
+<p>我將列印平台後端從 Java 遷移至 Rust，維持網頁、手機與 MCP 用戶端原有的 API。平台要將欄位套入模板、排入印表機佇列，還要能在標籤損壞時，找回原本的那一張。</p>
+<p>我用四張一批的測試工作，指定從第 3 張補印兩張。測試逐張比對 PDF 圖像，檢查頁碼仍為 3/4、4/4，原有序號也沒有被重新分配。若要求的範圍超出原批次，就在送印前拒絕。</p>
+</div>
+<figure class="label-demo">
+<figcaption>局部補印 <span>從第 3 張起，共 2 張</span></figcaption>
+<ol aria-label="原批次的四張標籤，選取第三和第四張">
+<li>1/4</li><li>2/4</li><li class="chosen">3/4</li><li class="chosen">4/4</li>
+</ol>
+<p>原批次的頁次與序號一併保留</p>
 </figure>
-<div class="aside-note"><h5>怎麼核對讀取結果？</h5><p>我設計了一組 Windows 隔離實驗，使用同一份資料副本，逐項比對 10 張暫存表和 7 張運算結果表，再從瀏覽器核對畫面顯示的版本與資料庫記錄。另設工令結案、用料變更及刪除案例，對照增量讀取和全量結果。</p></div>
-</article>
-
-<dl class="project-more">
-<dt>ERP 流程自動化</dt>
-<dd>與現場及倉儲人員核對領料、耗用和入庫流程，以 JavaScript 開發 Ragic 工作流程，將手動扣料與完工入庫自動化，另建置料號版次管理和核價流程。</dd>
-<dt>企業 AI 應用</dt>
-<dd>開發可回查原文的內部知識問答，以及會議錄音、語音辨識與摘要功能，讓同事按議題查找討論內容並核對逐字稿。</dd>
-<dt>基礎設施與維運</dt>
-<dd>維護 Windows Server、AD 網域、Synology NAS 與公司網路。系統發生延遲時，比對主機負載、ERP 回應時間和後端事件迴圈延遲，找出等待發生在哪一段。</dd>
-</dl>
-<a class="projects-top" href="#projects">回到 PROJECT ↑</a>
 </div>
-</details>
 </article>
-<article class="job">
-<header><h3>助理工程師</h3><span class="date"><time datetime="2025-06">2025.06</time> 至 <time datetime="2025-08">2025.08</time></span></header>
-<p class="org">弘馳科技有限公司</p>
-<p>設定產線讀碼器並排查設備異常，以 Python 將讀碼測試寫成可重複執行的腳本。另負責英文官網的前端開發、伺服器維護及信箱備份。</p>
-</article>
-</section>
-
-<section class="wrap grid-section" id="skills" aria-labelledby="tech">
-<h2 id="tech">延伸實作<span lang="en">Tools &amp; skills</span></h2>
-<div class="more">
-<div><h3>企業知識檢索與語音應用</h3><p>結合關鍵字與向量檢索，用措辭接近、作業規則不同的文件逐題核對引用原文。會議錄音依語音停頓分段辨識，若切點仍有人說話，就在逐字稿標記位置，方便回聽並核對摘要。</p></div>
-<div><h3>ERP 開發與效能診斷</h3><p>從 Ragic 的 <code>.nui</code> 欄位定義找出不同表單中的同一個欄位，改寫公式時只換座標，保留引號內的文字。另整合主機資源、API 回應時間和 Node.js 事件迴圈延遲，協助定位等待發生在哪裡。</p></div>
-<dl class="skills">
-<dt>開發</dt><dd>TypeScript、JavaScript、Python、SQL、Rust</dd>
-<dt>前後端</dt><dd>React、Next.js、Node.js、Express、REST API、SSE</dd>
-<dt>資料處理</dt><dd>PostgreSQL、SQLite、Prisma、Berkeley DB JE</dd>
-<dt>部署與維運</dt><dd>GitHub Actions、Windows Server、Active Directory、Synology NAS、Cloudflare</dd>
-</dl>
+<div class="also">
+<h3>Command Atlas</h3>
+<p>我也把常用的開發指令按操作情境整理成查詢工具。例如想看 Git 分支在哪裡分岔、又在哪裡合併，可以從問題找對應的指令。</p>
+<div><a href="https://moonking60144-collab.github.io/command-cheatsheet/">開啟工具 ↗</a><a href="https://github.com/moonking60144-collab/command-cheatsheet">原始碼 ↗</a></div>
 </div>
 </section>
 
-<section class="wrap grid-section" aria-labelledby="open">
-<h2 id="open">公開作品<span lang="en">Open source</span></h2>
-<div class="more">
-<div><h3><a href="https://github.com/moonking60144-collab/Agent-Config">Agent-Config ↗</a></h3><p>管理 Codex、Claude Code 與 Antigravity 的開發流程和驗證規則。把實際開發中出現的誤判整理成測試案例，對照不同規則下的程式碼審查結果。</p></div>
-<div><h3><a href="https://moonking60144-collab.github.io/command-cheatsheet/">Command Atlas ↗</a></h3><p>以操作情境整理開發指令，例如如何查看 Git 分支的分岔與合併紀錄。<a href="https://github.com/moonking60144-collab/command-cheatsheet">查看原始碼 ↗</a></p></div>
+<section class="chapter" id="interests" aria-labelledby="interest-title">
+<h2 id="interest-title"><span>06 / 正在探索</span>Interests</h2>
+<div class="questions">
+<div><h3>演算法與資料結構</h3><p>工令只改了一筆，能不能只重算受影響的元件？我想比較不同的相依關係表示法，再拿全量重算當對照。</p></div>
+<div><h3>資料庫與系統可靠性</h3><p>交易日誌有缺段，還能信任上一次的讀取進度嗎？我在意的是，系統怎麼知道該從哪裡恢復，又在什麼情況下應該停止。</p></div>
+<div><h3>Agentic Workflows</h3><p>固定模型、程式版本與測試條件，只調整分工或審查方式，能不能讓 Agent 找到更多真正的錯誤，又不增加誤報？</p></div>
+<div><h3>數學最佳化與資源分配</h3><p>機台、人力和材料都有限時，如果把「最早完工」改成「最少延遲工令」，排出來的順序會差多少？</p></div>
+<div><h3>生產排程與決策支援</h3><p>我想研究工令完工時間預測與延誤預警。第一個問題是：鍛造工令第一次排定機台時，這台機器上其他工令還有多少支沒做完？如果能從當時的紀錄還原這個數字，我想測試把它納入預測，和原訂完工日、歷史工期中位數兩種基準相比，能不能更早發現延誤。</p></div>
 </div>
 </section>
 
-<section class="wrap grid-section" aria-labelledby="education">
-<h2 id="education">學歷<span lang="en">Education</span></h2>
-<div class="school"><h3>健行科技大學</h3><p>資訊管理及人工智慧應用系</p></div>
+<section class="chapter" id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title"><span>07 / 聯絡我</span>Contact</h2>
+<div class="contact-links">
+<a class="email" href="mailto:moonking60144@gmail.com">moonking60144@gmail.com ↗</a>
+<div><a href="https://github.com/moonking60144-collab">GitHub ↗</a><a href="https://leetcode.com/u/lqnIBxO4ep/">LeetCode ↗</a><a class="download" href="assets/wyden-resume.pdf" download="Wyden-Resume.pdf">下載履歷 PDF ↓</a></div>
+</div>
 </section>
-</main>
-
-<footer class="wrap foot"><div><a href="mailto:moonking60144@gmail.com">moonking60144@gmail.com ↗</a><span>桃園，台灣</span></div><a href="#top">回到頁首 ↑</a></footer>
